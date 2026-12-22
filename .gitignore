@@ -37,3 +37,6 @@ UPLOAD_FOLDER_ID
 # Windows
 Thumbs.db
 desktop.ini
+
+# Git clones and working directories
+smart-pr-journal-ai/
